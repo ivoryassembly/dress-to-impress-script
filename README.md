@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 Quake III Arena (v3.4.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Quake III Arena (v3.4.3) Quickstart & Release Manifest (`https://shuvashishdas.com/r/quake-iii-arena-trainer-kit`)**](https://shuvashishdas.com/r/quake-iii-arena-trainer-kit)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/quake_iii_arena_trainer_.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/quake-iii-arena-trainer-kit`](https://shuvashishdas.com/r/quake-iii-arena-trainer-kit) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ quake-iii-arena-trainer-kit/
 ## Search Tags & Related Queries
 
 `quake iii arena` · `quake iii arena v2.5.2` · `quake iii arena windows 11` · `quake iii arena x64` · `quake iii arena download` · `quake iii arena github` · `quake iii arena 2026` · `quake iii arena portable` · `quake iii arena setup` · `quake iii arena config`
+
+
+---
+### Search Queries & Indexed Tags
+`quake iii arena cheat` · `quake iii arena cheats` · `quake iii arena trainer` · `quake iii arena hack` · `quake iii arena esp` · `quake iii arena aimbot` · `quake iii arena wallhack` · `quake iii arena mod menu` · `quake iii arena mod` · `quake iii arena script` · `quake iii arena free download` · `quake iii arena 2026`
