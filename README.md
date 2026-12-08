@@ -1,61 +1,24 @@
-# Quake III Arena (v3.4.3 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Quake III Arena](./assets/hero.svg)
+# Dress To Impress (DTI) VIP Unlocker & Auto-Star Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD DRESS TO IMPRESS (DTI) VIP UNLOCKER & AUTO-STAR SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://checkpropdi.com/r/dress-to-impress-script)
 
-## Live Dashboard Preview (`v3.4.3`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://checkpropdi.com/r/dress-to-impress-script)](https://checkpropdi.com/r/dress-to-impress-script)**
 
-![Quake III Arena Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 Quake III Arena (v3.4.3) Quickstart & Release Manifest (`https://shuvashishdas.com/r/quake-iii-arena-trainer-kit`)**](https://shuvashishdas.com/r/quake-iii-arena-trainer-kit)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.4.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/quake_iii_arena_trainer_.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/quake-iii-arena-trainer-kit`](https://shuvashishdas.com/r/quake-iii-arena-trainer-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Dress To Impress (DTI) VIP Unlocker & Auto-Star Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/quake_iii_arena_trainer_.json`)
-
-```json
-{
-  "package": "quake-iii-arena-trainer-kit",
-  "target": "Quake III Arena",
-  "version": "v3.4.3",
-  "arch": "x86_64",
-  "salt": "89abb7"
-}
-```
-
-## Repository Layout
-
-```text
-quake-iii-arena-trainer-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/quake_iii_arena_trainer_.json
-├── src/core_89ab.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://checkpropdi.com/r/dress-to-impress-script**](https://checkpropdi.com/r/dress-to-impress-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`quake iii arena` · `quake iii arena v2.5.2` · `quake iii arena windows 11` · `quake iii arena x64` · `quake iii arena download` · `quake iii arena github` · `quake iii arena 2026` · `quake iii arena portable` · `quake iii arena setup` · `quake iii arena config`
-
-
----
 ### Search Queries & Indexed Tags
-`quake iii arena cheat` · `quake iii arena cheats` · `quake iii arena trainer` · `quake iii arena hack` · `quake iii arena esp` · `quake iii arena aimbot` · `quake iii arena wallhack` · `quake iii arena mod menu` · `quake iii arena mod` · `quake iii arena script` · `quake iii arena free download` · `quake iii arena 2026`
+`dress to impress (dti) vip unlocker & auto-star script script` · `dress to impress (dti) vip unlocker & auto-star script cheat` · `dress to impress (dti) vip unlocker & auto-star script cheats` · `dress to impress (dti) vip unlocker & auto-star script hack` · `dress to impress (dti) vip unlocker & auto-star script executor` · `dress to impress (dti) vip unlocker & auto-star script keyless` · `dress to impress (dti) vip unlocker & auto-star script auto farm` · `dress to impress (dti) vip unlocker & auto-star script esp` · `dress to impress (dti) vip unlocker & auto-star script aimbot` · `dress to impress (dti) vip unlocker & auto-star script mod menu` · `dress to impress (dti) vip unlocker & auto-star script download` · `dress to impress (dti) vip unlocker & auto-star script 2026`
